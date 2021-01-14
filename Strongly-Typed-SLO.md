@@ -5,6 +5,8 @@ To create the actual SLO, a service provider must instantiate the `ServiceLevelO
 It takes three generic parameters to enable type safety: `C` is used for the type of `SloConfiguration` object that will carry the parameters from an `SloMapping`, `O` is used for the type of `SloOutput`, which will be fed to the elasticity strategy, and `T` is used to define the type of target workload the SLO supports.
 An ElasticityStrategy uses the same mechanism to define the type of `SloOutput` that it expects as input.
 
+![SLO Type Safety](https://github.com/SLOCloud/SLOC/raw/master/assets/slo-type-safety.svg)
+
 The Figure above, illustrates how the type safety feature of SLO Script works.
 There are two sets of types: those determined by the `ServiceLevelObjective` and those determined by the ElasticityStrategy.
 The `ServiceLevelObjective` defines that it needs a certain type of `SloConfiguration` (indicated by the yellow color) as configuration input.
